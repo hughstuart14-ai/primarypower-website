@@ -1,0 +1,52 @@
+/* PRIMARY POWER brand tokens v1.0 (14 Dec 2026)
+   Fonts: Exo 2 (Google Fonts, free OFL). Load weights 400, 500, 600, 700.
+   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&display=swap" rel="stylesheet"> */
+:root{
+  /* Core palette (from the approved concept, do not change) */
+  --pp-blue:#0868F5;            /* Primary Blue: logo, buttons, links on light, accents */
+  --pp-graphite:#101820;        /* Graphite: dark backgrounds, body text on light */
+  --pp-white:#F4F6F8;           /* Industrial White: light backgrounds, text on dark */
+  --pp-steel:#8995A3;           /* Steel Grey: secondary text on dark, rules, borders */
+
+  /* Supporting tints (derived, for UI states and accessibility) */
+  --pp-blue-600:#0656D0;        /* hover / pressed */
+  --pp-blue-300:#3D8BFF;        /* small blue text on graphite (5.4:1) */
+  --pp-blue-50:#E8F1FE;         /* light blue fills, table highlights */
+  --pp-graphite-800:#1A2430;    /* raised panels on dark */
+  --pp-graphite-700:#263241;    /* borders on dark */
+  --pp-steel-700:#5E6B7A;       /* small grey text on light (5.0:1) */
+  --pp-steel-200:#D5DBE2;       /* borders on light */
+  --pp-pure-white:#FFFFFF;      /* paper, documents */
+  --pp-livery-yellow:#F2D51C;   /* vehicle livery pinstripe only, not for web or documents */
+
+  /* Functional */
+  --pp-success:#1E9E5A; --pp-warning:#E8A317; --pp-danger:#D93F3F;
+
+  /* Type */
+  --pp-font:"Exo 2","Segoe UI",Arial,sans-serif;
+  --pp-fs-display:3.5rem; --pp-fs-h1:2.5rem; --pp-fs-h2:2rem; --pp-fs-h3:1.5rem; --pp-fs-h4:1.25rem;
+  --pp-fs-body:1rem; --pp-fs-small:.875rem; --pp-fs-label:.75rem;
+  --pp-lh-tight:1.1; --pp-lh-heading:1.2; --pp-lh-body:1.6;
+  --pp-fw-regular:400; --pp-fw-medium:500; --pp-fw-semibold:600; --pp-fw-bold:700;
+  --pp-tracking-label:.12em;    /* uppercase labels */
+
+  /* Space (4px base), radius, elevation */
+  --pp-space-1:4px; --pp-space-2:8px; --pp-space-3:12px; --pp-space-4:16px; --pp-space-5:24px;
+  --pp-space-6:32px; --pp-space-7:48px; --pp-space-8:64px; --pp-space-9:96px;
+  --pp-radius-sm:4px; --pp-radius:8px; --pp-radius-lg:12px;
+  --pp-shadow:0 1px 2px rgba(16,24,32,.08),0 4px 12px rgba(16,24,32,.08);
+  --pp-maxw:1200px;
+  --pp-fold-angle:20.7deg;      /* the P's fold/stem angle: use for diagonal cuts and stripes */
+}
+/* Minimal base styles */
+body{font-family:var(--pp-font);font-size:var(--pp-fs-body);line-height:var(--pp-lh-body);color:var(--pp-graphite);background:var(--pp-white)}
+.pp-dark{background:var(--pp-graphite);color:var(--pp-white)}
+h1,h2,h3,h4{font-weight:var(--pp-fw-bold);line-height:var(--pp-lh-heading);letter-spacing:.01em}
+.pp-label{font-size:var(--pp-fs-label);font-weight:var(--pp-fw-semibold);letter-spacing:var(--pp-tracking-label);text-transform:uppercase;color:var(--pp-steel-700)}
+.pp-dark .pp-label{color:var(--pp-steel)}
+a{color:var(--pp-blue)} .pp-dark a{color:var(--pp-blue-300)}
+.pp-btn{display:inline-block;font:600 1rem/1 var(--pp-font);padding:14px 22px;border-radius:var(--pp-radius-sm);background:var(--pp-blue);color:#fff;text-decoration:none;border:0}
+.pp-btn:hover{background:var(--pp-blue-600)}
+.pp-btn--ghost{background:transparent;color:var(--pp-blue);box-shadow:inset 0 0 0 2px var(--pp-blue)}
+.pp-dark .pp-btn--ghost{color:var(--pp-white);box-shadow:inset 0 0 0 2px var(--pp-steel)}
+.pp-rule{height:4px;background:var(--pp-blue);border:0}
