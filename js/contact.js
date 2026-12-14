@@ -1,7 +1,7 @@
 /* Contact form. Sends to Web3Forms (free), which emails each enquiry on.
    Paste the access key from web3forms.com into ACCESS_KEY. Until then the form says it isn't connected yet. */
 {
-  const ACCESS_KEY = '';
+  const ACCESS_KEY = '174fb061-3f88-45d6-b483-f4a6a8f0a2f9';
   const form = document.getElementById('cform');
   const status = document.getElementById('f-status');
   const btn = document.getElementById('f-send');
